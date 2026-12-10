@@ -79,17 +79,3 @@ Car-Evaluation-Random-Forest/
 pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 ```
 
-## How to Run
-1. Clone the repository.
-2. Open the project in Jupyter Notebook.
-3. Keep the CSV file and notebook in the same folder.
-4. Execute all notebook cells.
-
-## Future Improvements
-- Hyperparameter tuning
-- Cross-validation
-- Comparison with other classification algorithms
-- Improved model generalization
-
-## Disclaimer
-This project is developed for educational purposes and demonstrates a machine learning classification workflow.
